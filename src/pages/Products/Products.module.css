@@ -1,0 +1,240 @@
+.toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+.search {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 14px;
+    outline: none;
+    width: 300px;
+}
+.search:focus {
+    border-color: var(--primary);
+}
+.imgCell {
+    width: 48px;
+    height: 48px;
+}
+.thumb {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.noImg {
+    width: 48px;
+    height: 48px;
+    background: var(--border);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-3);
+    font-size: 18px;
+}
+.actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+.uploadBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: var(--border);
+    cursor: pointer;
+    font-size: 14px;
+}
+.uploadBtn:hover {
+    background: #d1d5db;
+}
+.row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.sizeSection {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+}
+.sizeTitle {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-2);
+    margin-bottom: 10px;
+}
+.sizeRow {
+    display: grid;
+    grid-template-columns: 80px 1fr 1fr;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+.sizeLabel {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.modalFooter {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+}
+
+/* Image uploader */
+.imgUploader {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    min-height: 100px;
+    background: #fafafa;
+}
+.imgThumbWrap {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+}
+.imgThumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+.imgRemove {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--danger);
+    color: #fff;
+    border: none;
+    font-size: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+.imgPrimary {
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 9px;
+    padding: 1px 5px;
+    border-radius: 3px;
+}
+.imgNew {
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    background: var(--success);
+    color: #fff;
+    font-size: 9px;
+    padding: 1px 5px;
+    border-radius: 3px;
+}
+.imgAdd {
+    width: 80px;
+    height: 80px;
+    border: 1.5px dashed var(--border);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--text-3);
+    font-size: 11px;
+    gap: 4px;
+    transition: border-color 0.15s, color 0.15s;
+}
+.imgAdd:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+.imgAdd span {
+    font-size: 24px;
+    line-height: 1;
+}
+.imgHint {
+    font-size: 11px;
+    color: var(--text-3);
+    margin-top: 6px;
+}
+
+/* ── Topping Picker ─────────────────────────── */
+.toppingPicker {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 220px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+}
+.toppingItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    gap: 10px;
+    transition: border-color .15s;
+}
+.toppingSelected {
+    border-color: var(--primary);
+    background: #fff5f5;
+}
+.toppingCheck {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex: 1;
+    input[type='checkbox'] {
+        accent-color: var(--primary);
+        width: 15px;
+        height: 15px;
+        cursor: pointer;
+    }
+}
+.toppingName { font-size: 13px; font-weight: 500; color: var(--text-1); }
+.toppingPrice {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: var(--text-2);
+    flex-shrink: 0;
+}
+.toppingPriceInput {
+    width: 80px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 13px;
+    outline: none;
+    &:focus { border-color: var(--primary); }
+}
+.toppingEmpty { font-size: 13px; color: var(--text-3); padding: 8px; }

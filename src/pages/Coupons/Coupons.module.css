@@ -1,0 +1,38 @@
+.codeTag {
+    font-family: monospace;
+    font-size: 13px;
+    font-weight: 700;
+    background: #fff5f5;
+    color: var(--primary);
+    padding: 3px 10px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+    border: 1px solid #fecaca;
+}
+
+.valueTag {
+    font-size: 13px;
+    font-weight: 600;
+    color: #16a34a;
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.dateRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.modalFooter {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+}

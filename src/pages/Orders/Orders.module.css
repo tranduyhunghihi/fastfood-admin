@@ -1,0 +1,131 @@
+.toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    align-items: center;
+}
+.filterSelect {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 14px;
+    outline: none;
+    background: var(--surface);
+}
+.filterSelect:focus {
+    border-color: var(--primary);
+}
+.search {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 14px;
+    outline: none;
+    width: 220px;
+}
+.search:focus {
+    border-color: var(--primary);
+}
+.custName {
+    font-size: 13px;
+    font-weight: 600;
+}
+.custPhone {
+    font-size: 12px;
+    color: var(--text-3);
+}
+.total {
+    font-weight: 700;
+    color: var(--primary);
+}
+.actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+.actions button {
+    min-width: 80px;
+    justify-content: center;
+}
+
+/* Detail modal */
+.detailGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+.detailLabel {
+    font-size: 11px;
+    color: var(--text-3);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 2px;
+}
+.address {
+    font-size: 13px;
+    color: var(--text-2);
+    margin-bottom: 16px;
+}
+.itemsList {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+.itemRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 14px;
+}
+.itemRow:last-child {
+    border-bottom: none;
+}
+.itemName {
+    flex: 1;
+}
+.itemQty {
+    color: var(--text-3);
+    min-width: 30px;
+    text-align: center;
+}
+.itemPrice {
+    font-weight: 600;
+    min-width: 100px;
+    text-align: right;
+}
+.priceSummary {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 0;
+    border-top: 1px solid var(--border);
+    margin-bottom: 12px;
+}
+.priceRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: var(--text-2);
+}
+.priceTotal {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-1);
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+}
+.notes {
+    font-size: 13px;
+    color: var(--text-2);
+    background: #f9fafb;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+}

@@ -1,0 +1,129 @@
+.periodTabs {
+    display: flex;
+    gap: 4px;
+    background: var(--border);
+    border-radius: 8px;
+    padding: 3px;
+}
+.periodBtn {
+    padding: 6px 14px;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-2);
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.periodBtn:hover {
+    color: var(--text-1);
+}
+.periodActive {
+    background: var(--surface);
+    color: var(--text-1);
+    box-shadow: var(--shadow);
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.chartsRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+.bottomRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.chartCard {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow);
+}
+.chartTitle {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text-1);
+}
+.chartArea {
+    height: 220px;
+}
+.donutArea {
+    height: 220px;
+}
+
+.topList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 4px;
+}
+.topItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.topRank {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-2);
+    flex-shrink: 0;
+}
+.topInfo {
+    flex: 1;
+    min-width: 0;
+}
+.topNameRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+.topName {
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+}
+.topQty {
+    font-size: 12px;
+    color: var(--text-3);
+    white-space: nowrap;
+}
+.topBar {
+    height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+}
+.topBarFill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 2px;
+    transition: width 0.5s ease;
+}
+.empty {
+    font-size: 13px;
+    color: var(--text-3);
+    text-align: center;
+    padding: 20px 0;
+}

@@ -1,0 +1,79 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+}
+.card {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.logo {
+    font-size: 40px;
+    text-align: center;
+}
+.title {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--primary);
+}
+.sub {
+    font-size: 13px;
+    color: var(--text-2);
+    text-align: center;
+    margin-top: -8px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.field label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-2);
+}
+.field input {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    outline: none;
+}
+.field input:focus {
+    border-color: var(--primary);
+}
+.error {
+    font-size: 13px;
+    color: var(--danger);
+    background: #fee2e2;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+.btn {
+    padding: 12px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 4px;
+    transition: opacity 0.15s;
+}
+.btn:hover {
+    opacity: 0.88;
+}
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

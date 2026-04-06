@@ -1,0 +1,107 @@
+.titleCell {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-1);
+}
+.actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+.contentArea {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-family: monospace;
+    resize: vertical;
+    outline: none;
+    min-height: 200px;
+    &:focus {
+        border-color: var(--primary);
+    }
+}
+.imgPreview {
+    width: 100%;
+    max-height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+.row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+}
+
+/* ── Image upload ─────────────────────── */
+.imgUploadWrap {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.imgPickLabel {
+    width: 120px;
+    height: 90px;
+    border: 2px dashed var(--border);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    color: var(--text-3);
+    transition: border-color .15s;
+    &:hover { border-color: var(--primary); color: var(--primary); }
+}
+.imgPickIcon { font-size: 24px; }
+.imgPreviewWrap {
+    position: relative;
+    width: 180px;
+}
+.imgPreview {
+    width: 180px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    display: block;
+}
+.imgRemoveBtn {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: none;
+    background: #c8102e;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover { background: #a80d26; }
+}
+.uploadingText {
+    font-size: 12px;
+    color: var(--primary);
+    margin-top: 6px;
+    animation: pulse 1s infinite;
+}
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .4; }
+}
