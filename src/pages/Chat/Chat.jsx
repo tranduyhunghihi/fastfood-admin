@@ -3,7 +3,9 @@ import { PageHeader, Badge } from '../../components/Shared/Shared';
 import styles from './Chat.module.css';
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = 'http://localhost:5000';
+const SOCKET_URL = process.env.REACT_APP_API_URL
+    ? process.env.REACT_APP_API_URL.replace(/\/api$/, '')
+    : 'http://localhost:5000';
 
 export default function Chat() {
     const [conversations, setConversations] = useState([]);
@@ -16,7 +18,7 @@ export default function Chat() {
     const inputRef = useRef(null);
 
     useEffect(() => {
-        const socket = io(SOCKET_URL, { transports: ['websocket'] });
+        const socket = io(SOCKET_URL, { transports: ['websocket', 'polling'] });
         socketRef.current = socket;
 
         socket.on('connect', () => {
